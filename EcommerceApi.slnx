@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EcommerceApi/EcommerceApi.csproj" />
+  <Project Path="EcommerceConsole/EcommerceConsole.csproj" />
+</Solution>
